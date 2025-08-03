@@ -1,0 +1,8 @@
+{
+	"Id": "NoDOTweenLogs",
+	"Version": "1.0.0",
+	"DisplayName": "No DOTween Logs",
+	"AssemblyName": "NoDOTweenLogs.dll",
+	"Author": "paring",
+	"EntryMethod": "NoDOTweenLogs.Entry.Load"
+}
